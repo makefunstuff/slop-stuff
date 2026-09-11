@@ -1,5 +1,10 @@
 # slop-stuff
 
+This repository is the mix of cloud and local inference generated noise. Which is sometimes useful (mostly not)
+Brainfart ideas, cheatsheets and other stuff goes here.
+
+## NB: clanker text below
+
 A dense wiki of AI-generated cheatsheets and usage notes, built with [Hugo](https://gohugo.io/) and served at
 [makefunstuff.github.io/slop-stuff](https://makefunstuff.github.io/slop-stuff/).
 

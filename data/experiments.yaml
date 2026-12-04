@@ -5,3 +5,10 @@
   tags:
     - game
     - phaser 3
+- title: Snake
+  url: https://makefunstuff.github.io/qwen4/
+  repo: https://github.com/makefunstuff/qwen4
+  description: Classic snake on a 21x21 grid — one self-contained HTML5 canvas file, no build step, no dependencies. Keyboard + swipe, speed ramps with score, best score in localStorage.
+  tags:
+    - game
+    - canvas
